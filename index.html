@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anime Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/animejs@5.0.1/dist/bundles/anime.umd.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrapper">
+      <h1>Anime Search</h1>
+      <p>Search for anime and view the info provided by the api.</p>
+    </div>
+  </header>
+  <main class="wrapper">
+    <form id="search-form">
+      <label for="search-input">Anime title</label>
+      <div class="search-row">
+        <input type="search" id="search-input" value="Gundam" placeholder="Search for an anime" required>
+        <button id="search-button" type="submit">Search</button>
+      </div>
+    </form>
+
+    <p id="status" role="status"></p>
+    <section id="results" class="results" aria-label="Anime search results"></section>
+
+    <template id="card-template">
+      <article class="anime-card">
+        <img class="cover" alt="">
+        <div class="card-content">
+          <h2 class="title"></h2>
+          <p class="score"></p>
+          <p class="episodes"></p>
+          <a class="anime-link" target="_blank" rel="noopener noreferrer">View on AniList</a>
+        </div>
+      </article>
+    </template>
+  </main>
+</body>
+</html>

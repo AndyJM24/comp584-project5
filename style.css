@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #111827;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+.wrapper {
+  width: 94%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.header {
+  background-color: #243652;
+  border-bottom: 3px solid #93b4f5;
+  padding: 24px 0;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 0;
+  color: #dbeafe;
+}
+
+main {
+  padding: 24px 0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/*search input and button are together */
+.search-row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #64748b;
+  border-radius: 5px;
+  background-color: #f1f5f9;
+  font-size: 16px;
+}
+
+button {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 5px;
+  color: #111827;
+  background-color: #93b4f5;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #bfd4ff;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #fbbf24;
+  outline-offset: 3px;
+}
+
+#status {
+  color: #cbd5e1;
+}
+/* Grid adjusts the number of cards */
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+.anime-card {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+.card-content {
+  padding: 14px;
+}
+.title {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+.card-content p {
+  margin: 5px 0;
+  color: #cbd5e1;
+}
+.anime-link {
+  display: inline-block;
+  margin-top: 10px;
+  color: #b7d0ff;
+}
+@media screen and (max-width: 480px) {
+  .search-row {
+    flex-direction: column;
+  }
+  .results {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
